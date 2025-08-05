@@ -19,4 +19,4 @@ ENV/
 .env
 
 # VSCode設定（任意）
-.vscode/
+.vscode/".env" 
