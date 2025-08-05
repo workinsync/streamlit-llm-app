@@ -1,0 +1,22 @@
+# Created by venv; see https://docs.python.org/3/library/venv.html
+
+# Python
+__pycache__/
+*.py[cod]
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+
+# 仮想環境
+.env/
+.venv/
+env/
+ENV/
+
+# 環境変数
+.env
+
+# VSCode設定（任意）
+.vscode/
